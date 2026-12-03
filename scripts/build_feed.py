@@ -145,6 +145,11 @@ def headlines(now):
         except Exception as e:  # noqa: BLE001
             errors.append(f"{outlet} {section} feed: {type(e).__name__}")
             continue
+        dated = [w for *_, w in items if w]
+        print(f"[feed] {outlet} {section}: {len(items)} items, newest {max(dated) if dated else 'n/a'}")
+        if not items:
+            errors.append(f"{outlet} {section} feed: no items")
+            continue
         bucket = sections.setdefault(section, [])
         seen = {t.lower() for t, *_ in bucket}
         for title, link, when in items:
