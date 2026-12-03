@@ -1,0 +1,37 @@
+name: Morning feed (TARS)
+
+on:
+  schedule:
+    # 08:23 UTC = 3:23am EST / 4:23am EDT, ahead of TARS at 4:47am ET.
+    # Weekdays only. Off the hour because GitHub delays :00 runs.
+    - cron: "23 8 * * 1-5"
+  workflow_dispatch: {}   # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: morning-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build feed
+        run: python scripts/build_feed.py
+
+      - name: Commit feed
+        run: |
+          git config user.name "crew-feeds bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/today.md
+          git diff --cached --quiet || git commit -m "Morning feed $(date -u +%Y-%m-%d)"
+          git push
