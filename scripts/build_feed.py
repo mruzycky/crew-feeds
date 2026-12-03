@@ -29,7 +29,7 @@ FEEDS = [
     ("Health", "STAT", "https://www.statnews.com/feed/"),
     ("Health", "NPR", "https://feeds.npr.org/1128/rss.xml"),
     ("Sports", "NPR", "https://feeds.npr.org/1055/rss.xml"),
-    ("Sports", "ESPN", "https://www.espn.com/espn/rss/news"),
+    ("Sports", "NYT", "https://rss.nytimes.com/services/xml/rss/nyt/Sports.xml"),
 ]
 
 errors = []
@@ -176,7 +176,7 @@ def main():
         "---",
         f"date: {today.isoformat()}",
         f"generated_utc: {now.strftime('%Y-%m-%dT%H:%MZ')}",
-        "sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, ESPN RSS",
+        "sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, NYT RSS",
         "---",
         f"# Crew feed · {today.strftime('%A, %b %-d, %Y')}",
         "",
