@@ -1,7 +1,7 @@
 ---
 date: 2026-12-03
-generated_utc: 2026-12-03T15:04Z
-sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, ESPN RSS
+generated_utc: 2026-12-03T15:05Z
+sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, NYT RSS
 ---
 # Crew feed · Thursday, Dec 3, 2026
 
@@ -50,4 +50,4 @@ sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, ESPN RSS
 - MLB locks out its players in salary cap fight that risks 2027 season · [NPR](https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap) · wed 12:29am
 
 ## Source status
-- Couldn't reach: ESPN Sports feed: ParseError
+- All sources OK
