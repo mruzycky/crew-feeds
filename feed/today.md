@@ -7,12 +7,12 @@ sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, ESPN RSS
 
 ## Weather
 ### Elkridge, MD
-- **Today**: 59°F · Partly Sunny · wind 2 to 6 mph SW
-  - Partly sunny, with a high near 59. Southwest wind 2 to 6 mph.
-- **Tonight**: 39°F · Mostly Cloudy · wind 2 mph W
-  - Mostly cloudy, with a low around 39. West wind around 2 mph.
-- **Friday**: 59°F · Mostly Cloudy then Chance Light Rain · wind 0 to 7 mph E · precip 31%
-  - A chance of rain between 3pm and 4pm. Mostly cloudy, with a high near 59. East wind 0 to 7 mph. Chance of precipitation is 30%.
+- **Today**: 58°F · Partly Sunny · wind 2 to 6 mph SW
+  - Partly sunny, with a high near 58. Southwest wind 2 to 6 mph.
+- **Tonight**: 40°F · Mostly Cloudy · wind 2 mph SW
+  - Mostly cloudy, with a low around 40. Southwest wind around 2 mph.
+- **Friday**: 58°F · Patchy Fog then Chance Rain Showers · wind 0 to 7 mph SE · precip 27%
+  - Patchy fog before 8am, then a chance of rain showers between 3pm and 5pm. Mostly cloudy, with a high near 58. Southeast wind 0 to 7 mph. Chance of precipitation is 30%.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
