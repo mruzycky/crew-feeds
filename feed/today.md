@@ -1,7 +1,7 @@
 ---
 date: 2026-12-03
-generated_utc: 2026-12-03T15:06Z
-sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, NYT RSS
+generated_utc: 2026-12-03T15:08Z
+sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
 # Crew feed · Thursday, Dec 3, 2026
 
@@ -46,8 +46,11 @@ sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, NYT RSS
 - Ready to find a new life purpose? Here's a tool to map your next chapter · [NPR](https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife) · thu 7:01am
 - STAT+: Biogen reports mixed outcomes from trials of lupus drug · [STAT](https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss) · thu 6:55am
 ### Sports
-- Baseball players and owners are in for a long fight as the MLB lockout begins · [NPR](https://www.npr.org/2026/12/02/nx-s1-6060455/baseball-players-and-owners-are-in-for-a-long-fight-as-the-mlb-lockout-begins) · wed 5:50pm
-- MLB locks out its players in salary cap fight that risks 2027 season · [NPR](https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap) · wed 12:29am
+- Where Alabama&#39;s 2027 class ranks after day one of Early Signing Period · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/where-alabamas-2027-class-ranks-150054495.html) · thu 10:00am
+- Dan Campbell on Bobby Wagner: We want to make sure he&#39;s physically right, then we&#39;ll see · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/dan-campbell-bobby-wagner-want-145616359.html) · thu 9:56am
+- Giants&#39; Deonte Banks expected to generate &#39;strong interest&#39; in free agency · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/giants-deonte-banks-expected-generate-145518335.html) · thu 9:55am
+- How East Bernard has overcome tragic death of its coach to reach state playoffs: &#39;Brahma family&#39; · [Yahoo Sports](https://sports.yahoo.com/high-school-sports/articles/east-bernard-overcome-tragic-death-145507143.html) · thu 9:55am
+- What NFL team execs are saying privately about trading for J.J. McCarthy in the offseason · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/nfl-team-execs-saying-privately-145500944.html) · thu 9:55am
 
 ## Source status
-- Couldn't reach: NYT Sports feed: no items
+- All sources OK
