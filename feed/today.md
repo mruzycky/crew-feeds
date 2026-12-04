@@ -1,56 +1,56 @@
 ---
-date: 2026-12-03
-generated_utc: 2026-12-03T15:08Z
+date: 2026-12-04
+generated_utc: 2026-12-04T09:38Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Thursday, Dec 3, 2026
+# Crew feed · Friday, Dec 4, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Today**: 58°F · Partly Sunny · wind 2 to 6 mph SW
-  - Partly sunny, with a high near 58. Southwest wind 2 to 6 mph.
-- **Tonight**: 40°F · Mostly Cloudy · wind 2 mph SW
-  - Mostly cloudy, with a low around 40. Southwest wind around 2 mph.
-- **Friday**: 58°F · Patchy Fog then Chance Rain Showers · wind 0 to 7 mph SE · precip 27%
-  - Patchy fog before 8am, then a chance of rain showers between 3pm and 5pm. Mostly cloudy, with a high near 58. Southeast wind 0 to 7 mph. Chance of precipitation is 30%.
+- **Overnight**: 40°F · Mostly Cloudy · wind 0 mph 
+  - Mostly cloudy, with a low around 40. Wind around 0 mph.
+- **Friday**: 60°F · Mostly Cloudy then Slight Chance Rain Showers · wind 0 to 7 mph E · precip 16%
+  - A slight chance of rain showers after 5pm. Mostly cloudy, with a high near 60. East wind 0 to 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.
+- **Friday Night**: 53°F · Patchy Fog · wind 6 mph S · precip 96%
+  - Rain showers before 10pm, then patchy fog and showers and thunderstorms between 10pm and 4am. Cloudy, with a low around 53. South wind around 6 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.
 
 ### Glenelg 2–7pm (hourly)
-- Flags: none
+- Flags: ⚡ thunderstorms in the forecast
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 56° | Partly Sunny | 5 mph | 0% |
-| 3pm | 56° | Partly Sunny | 5 mph | 0% |
-| 4pm | 56° | Partly Sunny | 3 mph | 0% |
-| 5pm | 53° | Partly Sunny | 3 mph | 0% |
-| 6pm | 51° | Mostly Cloudy | 2 mph | 0% |
-| 7pm | 47° | Mostly Cloudy | 2 mph | 0% |
+| 2pm | 58° | Mostly Cloudy | 8 mph | 3% |
+| 3pm | 58° | Cloudy | 8 mph | 11% |
+| 4pm | 56° | Slight Chance Rain Showers | 7 mph | 16% |
+| 5pm | 54° | Slight Chance Rain Showers | 7 mph | 23% |
+| 6pm | 55° | Rain Showers Likely | 7 mph | 69% |
+| 7pm | 53° | Showers And Thunderstorms | 7 mph | 95% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Tech companies issue urgent call for advanced security over AI threat · [BBC World](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss) · thu 9:55am
-- India's parliament expansion draws scrutiny over gerrymandering, Modi gains · [NPR](https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains) · thu 9:26am
-- Botswana investigates deaths of over 40 elephants after water pump failure · [BBC World](https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss) · thu 8:56am
-- Race to form new Israeli governing coalition hit by ultimatum · [BBC World](https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss) · thu 8:51am
-- Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv · [BBC World](https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss) · thu 7:24am
+- Five dead in serious incident at Russian nuclear centre, officials say · [BBC World](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss) · fri 4:21am
+- Jensen Huang says AI chips were smuggled into China in bruising Senate hearing · [BBC World](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss) · fri 2:16am
+- Head of Nobel Peace Prize committee won't get second term in rare move · [NPR](https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted) · fri 2:12am
+- US 'concerned' by reported plans to extend BBC licence fee to streaming platforms · [BBC World](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss) · fri 2:12am
+- Edmundo González, Venezuela's election winner, returns from exile in Spain · [NPR](https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return) · fri 1:32am
 ### Politics
+- Supreme Court rules against parent challenging state vaccine laws on religious grounds · [NPR](https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs) · thu 4:55pm
+- What we learned from Nvidia CEO Jensen Huang's Senate testimony · [NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony) · thu 2:17pm
 - SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers · [NPR](https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells) · thu 7:24am
-- Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks · [NPR](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing) · thu 5:00am
+- Nvidia CEO Jensen Huang testifies to Senate committee · [NPR](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing) · thu 5:00am
 - Immigration advocates are turning to an obscure law to try to sue the Trump administration · [NPR](https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration) · thu 5:00am
-- Trump administration proposes new school lunch rules and a definition of ultraprocessed food · [NPR](https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food) · wed 11:32pm
-- In Supreme Court gun case arguments, no slam dunk for either side · [NPR](https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois) · wed 6:53pm
 ### Health
-- STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss) · thu 9:19am
-- STAT+: GSK tests Shingrix in heart attack, stroke trial · [STAT](https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss) · thu 8:15am
-- Rising health care costs are not affecting states equally · [STAT](https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss) · thu 8:05am
-- Ready to find a new life purpose? Here's a tool to map your next chapter · [NPR](https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife) · thu 7:01am
-- STAT+: Biogen reports mixed outcomes from trials of lupus drug · [STAT](https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss) · thu 6:55am
+- STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants · [STAT](https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss) · fri 4:30am
+- Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding · [STAT](https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss) · fri 4:30am
+- Opinion: I’m an ICU physician. This flu season is particularly devastating · [STAT](https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss) · fri 4:30am
+- STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement · [STAT](https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss) · fri 4:30am
+- Deaths of two young marathoners raise new research questions about rhabdomyolysis · [STAT](https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss) · fri 4:30am
 ### Sports
-- Where Alabama&#39;s 2027 class ranks after day one of Early Signing Period · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/where-alabamas-2027-class-ranks-150054495.html) · thu 10:00am
-- Dan Campbell on Bobby Wagner: We want to make sure he&#39;s physically right, then we&#39;ll see · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/dan-campbell-bobby-wagner-want-145616359.html) · thu 9:56am
-- Giants&#39; Deonte Banks expected to generate &#39;strong interest&#39; in free agency · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/giants-deonte-banks-expected-generate-145518335.html) · thu 9:55am
-- How East Bernard has overcome tragic death of its coach to reach state playoffs: &#39;Brahma family&#39; · [Yahoo Sports](https://sports.yahoo.com/high-school-sports/articles/east-bernard-overcome-tragic-death-145507143.html) · thu 9:55am
-- What NFL team execs are saying privately about trading for J.J. McCarthy in the offseason · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/nfl-team-execs-saying-privately-145500944.html) · thu 9:55am
+- Can Browns&#39; rookie receivers follow the Bengals&#39; blueprint? · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/clevelands-rookie-receivers-cincinnatis-blueprint-100128281.html) · fri 4:30am
+- F1 Drivers Host End-of-Season Dinner in Abu Dhabi – 19 Attend But No Verstappen · [Yahoo Sports](https://sports.yahoo.com/f1/articles/f1-drivers-host-end-season-092608892.html) · fri 4:26am
+- Endrick chooses Milan but Real Madrid stand in the way · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/endrick-chooses-milan-real-madrid-092500910.html) · fri 4:25am
+- Former Schalke 04 winger Ilyes Hamache enjoying breakout season with revitalised Cambuur · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/former-schalke-04-winger-ilyes-092300132.html) · fri 4:23am
+- Fantasy Bundesliga: Scout squads for Matchday 12 · [Yahoo Sports](https://sports.yahoo.com/fantasy/articles/fantasy-bundesliga-scout-squads-matchday-092100524.html) · fri 4:21am
 
 ## Source status
 - All sources OK
