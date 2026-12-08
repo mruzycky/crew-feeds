@@ -1,56 +1,55 @@
 ---
-date: 2026-12-07
-generated_utc: 2026-12-07T09:47Z
+date: 2026-12-08
+generated_utc: 2026-12-08T20:37Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Monday, Dec 7, 2026
+# Crew feed · Tuesday, Dec 8, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Overnight**: 52°F · Patchy Fog · wind 12 mph SW · precip 6%
-  - Patchy fog. Cloudy. Low around 52, with temperatures rising to around 60 overnight. Southwest wind around 12 mph, with gusts as high as 22 mph. New rainfall amounts between a tenth and quarter of an inch possible.
-- **Monday**: 66°F · Scattered Rain Showers then Mostly Sunny · wind 13 to 23 mph W · precip 25%
-  - Scattered rain showers before 8am. Mostly sunny. High near 66, with temperatures falling to around 49 in the afternoon. West wind 13 to 23 mph, with gusts as high as 46 mph. Chance of precipitation is 30%. New rainfall amounts between a tenth and quarter of an inch possible.
-- **Monday Night**: 31°F · Clear · wind 3 to 13 mph W
-  - Clear, with a low around 31. West wind 3 to 13 mph, with gusts as high as 25 mph.
+- **This Afternoon**: 50°F · Sunny · wind 5 mph SW
+  - Sunny, with a high near 50. Southwest wind around 5 mph.
+- **Tonight**: 32°F · Partly Cloudy · wind 3 mph SW
+  - Partly cloudy, with a low around 32. Southwest wind around 3 mph.
+- **Wednesday**: 54°F · Sunny · wind 5 mph NW
+  - Sunny, with a high near 54. Northwest wind around 5 mph.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 53° | Sunny | 24 mph | 0% |
-| 3pm | 51° | Sunny | 23 mph | 0% |
-| 4pm | 49° · wind chill 42° | Sunny | 21 mph | 0% |
-| 5pm | 47° · wind chill 40° | Sunny | 20 mph | 0% |
-| 6pm | 44° · wind chill 37° | Clear | 15 mph | 0% |
-| 7pm | 42° · wind chill 35° | Clear | 12 mph | 0% |
+| 3pm | 48° · wind chill 45° | Sunny | 6 mph | 0% |
+| 4pm | 46° · wind chill 43° | Sunny | 6 mph | 0% |
+| 5pm | 44° · wind chill 41° | Sunny | 6 mph | 0% |
+| 6pm | 42° · wind chill 39° | Clear | 5 mph | 0% |
+| 7pm | 39° · wind chill 35° | Mostly Clear | 5 mph | 0% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Eisenkot says he has formed a government to replace Netanyahu as Israeli PM · [BBC World](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss) · mon 4:34am
-- New Yorkers march to honour immigrant chef killed in subway attack · [BBC World](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss) · mon 4:27am
-- Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air? · [BBC World](https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss) · mon 4:15am
-- Warning ticket prices will rise if more budget airlines collapse · [BBC World](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss) · mon 4:09am
-- South Africa's ports face fresh disruption after cyber threat · [BBC World](https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss) · mon 3:37am
+- Alexandria Ocasio-Cortez to run for Senate in 2028 · [BBC World](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss) · tue 2:31pm
+- Batman and Daredevil comic book author Frank Miller dies at 69 · [BBC World](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss) · tue 2:15pm
+- Trump cut funding for an Arctic climate report. Scientists produced it anyway · [NPR](https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic) · tue 2:00pm
+- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China · [BBC World](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss) · tue 1:58pm
+- Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment) · tue 1:31pm
 ### Politics
-- Senator Schumer announces plans to retire · [NPR](https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire) · sun 5:49pm
-- Politics chat: Huang hearing, G20 summit, Schumer's last term · [NPR](https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term) · sun 8:12am
-- ​Democratic leader Chuck Schumer to retire at the end of 2028 · [NPR](https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028) · sun 7:25am
-- Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance · [NPR](https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds) · sun 5:00am
-- Trump renames 2 California landmarks in honor of John Wayne after airport name change · [NPR](https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change) · sat 7:28pm
+- Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment) · tue 1:31pm
+- Alexandria Ocasio-Cortez says she will run for U.S. Senate · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate) · tue 8:58am
+- SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch · [NPR](https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors) · tue 6:57am
+- Trump administration wants to use TikTok settlement money to fund D.C. arch · [NPR](https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch) · tue 6:52am
+- Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent' · [NPR](https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress) · tue 6:52am
 ### Health
-- Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles · [STAT](https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss) · mon 4:30am
-- Opinion: Baby diapers are preventive care. Medicaid should cover them · [STAT](https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss) · mon 4:30am
-- Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors · [STAT](https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss) · mon 4:30am
-- STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say · [STAT](https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss) · mon 4:30am
-- STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms · [STAT](https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss) · mon 4:30am
+- STAT+: The U.K. struck a drug-pricing deal with the U.S. One European country thinks it was a lousy one · [STAT](https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss) · tue 3:14pm
+- STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP · [STAT](https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss) · tue 1:29pm
+- STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel · [STAT](https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss) · tue 12:56pm
+- EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says · [STAT](https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss) · tue 12:15pm
+- STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund · [STAT](https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss) · tue 12:08pm
 ### Sports
-- Tyson Fury faces Anthony Joshua in heavyweight showdown. Here&#39;s what to know · [Yahoo Sports](https://sports.yahoo.com/boxing/articles/tyson-fury-faces-anthony-joshua-093740072.html) · mon 4:37am
-- &#39;Sacrificing a bit too much&#39;: Ex-RCB captain &#39;surprised&#39; by Marco Jansen&#39;s IPL exit · [Yahoo Sports](https://sports.yahoo.com/cricket/articles/sacrificing-bit-too-much-ex-093700671.html) · mon 4:37am
-- Who slept best last night: Gianpiero Lambiase · [Yahoo Sports](https://sports.yahoo.com/f1/articles/slept-best-last-night-gianpiero-093654586.html) · mon 4:36am
-- Which Premier League players are close to yellow-card suspensions? · [Yahoo Sports](https://sports.yahoo.com/articles/premier-league-rules-yellow-card-081210815.html) · mon 4:30am
-- Wilson College names new esports director to lead its teams · [Yahoo Sports](https://sports.yahoo.com/general/articles/wilson-college-names-esports-director-093018352.html) · mon 4:30am
+- Fever hire Orlando Magic executive as new GM: Becky Bonner takes over team with huge questions · [CBS Sports](https://www.cbssports.com/wnba/news/indiana-fever-gm-hire-becky-bonner/) · tue 3:33pm
+- HQ PM Newsletter 12/08/2026 · [CBS Sports](https://www.cbssports.com/) · tue 3:30pm
+- Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season · [CBS Sports](https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/) · tue 3:30pm
+- Today's top games to watch, best bets, odds: Spurs vs. Grizzlies, Omaha vs. Texas Tech and more · [CBS Sports](https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-grizzlies-omaha-vs-texas-tech-and-more/) · tue 3:30pm
+- Rookie Tarris Reed Jr. in line for minutes after Spurs rule out Luke Kornet · [Yahoo Sports](https://sports.yahoo.com/nba/articles/rookie-tarris-reed-jr-line-202750027.html) · tue 3:27pm
 
 ## Source status
 - All sources OK
