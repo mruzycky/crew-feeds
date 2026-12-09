@@ -1,55 +1,52 @@
 ---
-date: 2026-12-08
-generated_utc: 2026-12-08T20:37Z
+date: 2026-12-09
+generated_utc: 2026-12-09T23:32Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Tuesday, Dec 8, 2026
+# Crew feed · Wednesday, Dec 9, 2026
 
 ## Weather
 ### Elkridge, MD
-- **This Afternoon**: 50°F · Sunny · wind 5 mph SW
-  - Sunny, with a high near 50. Southwest wind around 5 mph.
-- **Tonight**: 32°F · Partly Cloudy · wind 3 mph SW
-  - Partly cloudy, with a low around 32. Southwest wind around 3 mph.
-- **Wednesday**: 54°F · Sunny · wind 5 mph NW
-  - Sunny, with a high near 54. Northwest wind around 5 mph.
+- **Tonight**: 38°F · Cloudy · wind 2 mph E · precip 10%
+  - Cloudy, with a low around 38. East wind around 2 mph.
+- **Thursday**: 49°F · Partly Sunny then Slight Chance Light Rain · wind 3 mph E · precip 15%
+  - A slight chance of rain after 4pm. Partly sunny, with a high near 49. East wind around 3 mph. Chance of precipitation is 20%.
+- **Thursday Night**: 39°F · Chance Light Rain · wind 3 to 9 mph N · precip 30%
+  - A chance of rain before 1am, then a chance of rain showers. Mostly cloudy, with a low around 39. North wind 3 to 9 mph. Chance of precipitation is 30%. New rainfall amounts between a tenth and quarter of an inch possible.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 3pm | 48° · wind chill 45° | Sunny | 6 mph | 0% |
-| 4pm | 46° · wind chill 43° | Sunny | 6 mph | 0% |
-| 5pm | 44° · wind chill 41° | Sunny | 6 mph | 0% |
-| 6pm | 42° · wind chill 39° | Clear | 5 mph | 0% |
-| 7pm | 39° · wind chill 35° | Mostly Clear | 5 mph | 0% |
+| 6pm | 45° | Mostly Cloudy | 2 mph | 0% |
+| 7pm | 41° | Cloudy | 2 mph | 0% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Alexandria Ocasio-Cortez to run for Senate in 2028 · [BBC World](https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss) · tue 2:31pm
-- Batman and Daredevil comic book author Frank Miller dies at 69 · [BBC World](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss) · tue 2:15pm
-- Trump cut funding for an Arctic climate report. Scientists produced it anyway · [NPR](https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic) · tue 2:00pm
-- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China · [BBC World](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss) · tue 1:58pm
-- Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment) · tue 1:31pm
+- Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party · [BBC World](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss) · wed 4:41pm
+- Federal Reserve hikes US interest rate and signals further rises likely in 2027 · [BBC World](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss) · wed 4:02pm
+- Diana's iconic 'revenge dress' sells for $5.8m at New York auction · [BBC World](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss) · wed 2:29pm
+- Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support · [BBC World](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss) · wed 2:25pm
+- The Federal Reserve raises key interest rate despite pressure from Trump to cut · [NPR](https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation) · wed 2:05pm
 ### Politics
-- Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment) · tue 1:31pm
-- Alexandria Ocasio-Cortez says she will run for U.S. Senate · [NPR](https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate) · tue 8:58am
-- SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch · [NPR](https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors) · tue 6:57am
-- Trump administration wants to use TikTok settlement money to fund D.C. arch · [NPR](https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch) · tue 6:52am
-- Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent' · [NPR](https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress) · tue 6:52am
+- Republicans are on divergent paths as they try to avoid another government shutdown · [NPR](https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown) · wed 1:20pm
+- Hacks on water facilities more widespread than previously thought, new research finds · [NPR](https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research) · wed 8:00am
+- SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed · [NPR](https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez) · wed 7:10am
+- Legal and media coalition pushes courts for access to denaturalization records · [NPR](https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj) · wed 5:00am
+- 'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy · [NPR](https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation) · wed 5:00am
 ### Health
-- STAT+: The U.K. struck a drug-pricing deal with the U.S. One European country thinks it was a lousy one · [STAT](https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss) · tue 3:14pm
-- STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP · [STAT](https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss) · tue 1:29pm
-- STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel · [STAT](https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss) · tue 12:56pm
-- EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says · [STAT](https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss) · tue 12:15pm
-- STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund · [STAT](https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss) · tue 12:08pm
+- Study finds retraining the brain could help those with chronic pain · [NPR](https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain) · wed 4:40pm
+- STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law · [STAT](https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss) · wed 2:49pm
+- STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight · [STAT](https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss) · wed 2:41pm
+- STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’ · [STAT](https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss) · wed 2:06pm
+- STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process · [STAT](https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss) · wed 1:51pm
 ### Sports
-- Fever hire Orlando Magic executive as new GM: Becky Bonner takes over team with huge questions · [CBS Sports](https://www.cbssports.com/wnba/news/indiana-fever-gm-hire-becky-bonner/) · tue 3:33pm
-- HQ PM Newsletter 12/08/2026 · [CBS Sports](https://www.cbssports.com/) · tue 3:30pm
-- Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season · [CBS Sports](https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/) · tue 3:30pm
-- Today's top games to watch, best bets, odds: Spurs vs. Grizzlies, Omaha vs. Texas Tech and more · [CBS Sports](https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-spurs-vs-grizzlies-omaha-vs-texas-tech-and-more/) · tue 3:30pm
-- Rookie Tarris Reed Jr. in line for minutes after Spurs rule out Luke Kornet · [Yahoo Sports](https://sports.yahoo.com/nba/articles/rookie-tarris-reed-jr-line-202750027.html) · tue 3:27pm
+- NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more · [CBS Sports](https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/) · wed 6:25pm
+- Pro Picks: Chiefs will edge the Bengals as Patrick Mahomes and Joe Burrow renew rivalry · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/pro-picks-chiefs-edge-bengals-232333037.html) · wed 6:23pm
+- [UPDATED]: Mizzou volleyball sees four Tigers depart as offseason shakeup begins · [Yahoo Sports](https://sports.yahoo.com/college-sports/articles/mizzou-volleyball-sees-three-tigers-015730527.html) · wed 6:22pm
+- Liverpool’s gamble backfires – and it could come with a Champions League cost · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/liverpool-gamble-backfires-could-come-221608648.html) · wed 6:21pm
+- WWE star dead at 38; Cause of death revealed · [Yahoo Sports](https://sports.yahoo.com/wrestling/articles/wwe-star-dead-38-cause-212637742.html) · wed 6:21pm
 
 ## Source status
 - All sources OK
