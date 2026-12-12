@@ -1,47 +1,47 @@
 ---
-date: 2026-12-10
-generated_utc: 2026-12-11T01:41Z
+date: 2026-12-11
+generated_utc: 2026-12-12T01:40Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Thursday, Dec 10, 2026
+# Crew feed · Friday, Dec 11, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Tonight**: 39°F · Chance Light Rain · wind 2 to 6 mph N · precip 57%
-  - A chance of rain between 9pm and 4am, then rain showers likely. Mostly cloudy, with a low around 39. North wind 2 to 6 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.
-- **Friday**: 52°F · Rain Showers Likely then Partly Sunny · wind 6 to 15 mph NW · precip 65%
-  - Rain showers likely before 11am. Partly sunny, with a high near 52. Northwest wind 6 to 15 mph, with gusts as high as 29 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.
-- **Friday Night**: 32°F · Clear · wind 7 to 14 mph NW · precip 3%
-  - Clear, with a low around 32. Northwest wind 7 to 14 mph, with gusts as high as 26 mph.
+- **Tonight**: 31°F · Clear · wind 7 to 12 mph NW · precip 1%
+  - Clear, with a low around 31. Northwest wind 7 to 12 mph, with gusts as high as 22 mph.
+- **Saturday**: 49°F · Sunny · wind 6 mph W · precip 1%
+  - Sunny, with a high near 49. West wind around 6 mph.
+- **Saturday Night**: 35°F · Partly Cloudy · wind 3 mph S · precip 1%
+  - Partly cloudy, with a low around 35. South wind around 3 mph.
 
 ### Glenelg 2–7pm
 - Hourly window not available yet.
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote · [BBC World](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss) · thu 7:11pm
-- Looking back at the career of American Pie singer Don McLean · [BBC World](https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss) · thu 5:16pm
-- 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death · [NPR](https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy) · thu 5:00pm
-- Buyer of Princess Diana's $5.8m 'revenge dress' revealed · [BBC World](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss) · thu 4:05pm
-- Gunmen kill teacher and abduct students in Nigeria school raid · [BBC World](https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss) · thu 3:21pm
+- One person killed in 'targeted attack on Muslim community' at Milwaukee mosque · [BBC World](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss) · fri 8:25pm
+- What we know about the Milwaukee Islamic center shooting · [NPR](https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque) · fri 5:58pm
+- For nine days, millions of Americans have been locked out of their retirement accounts · [NPR](https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage) · fri 5:58pm
+- Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine · [BBC World](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss) · fri 5:21pm
+- Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires · [BBC World](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss) · fri 5:08pm
 ### Politics
-- Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers · [NPR](https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers) · thu 6:03pm
-- Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing · [NPR](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing) · thu 3:19pm
-- Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights · [NPR](https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity) · thu 1:00pm
-- How Nvidia has tried to influence congressional regulation · [NPR](https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation) · thu 9:13am
-- GOP leaders at odds on how to fund government. And, Israel to swear in a new government · [NPR](https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel) · thu 7:19am
+- What we know about the Milwaukee Islamic center shooting · [NPR](https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque) · fri 5:58pm
+- Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say · [NPR](https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center) · fri 3:51pm
+- Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death · [NPR](https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation) · fri 7:14am
+- A federal THC ban is a buzzkill for customers and businesses · [NPR](https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina) · fri 5:00am
+- Senate inches closer on vote to avoid an end-of-day government shutdown · [NPR](https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote) · fri 5:00am
 ### Health
-- The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat · [NPR](https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat) · thu 6:03pm
-- STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending · [STAT](https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss) · thu 5:51pm
-- 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death · [NPR](https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy) · thu 5:00pm
-- Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in · [NPR](https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses) · thu 2:01pm
-- Preventing heart disease means acting across a lifetime, guidelines say in a major shift · [STAT](https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss) · thu 2:00pm
+- CDC measles death tally now matches what’s been reported by states · [STAT](https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss) · fri 2:36pm
+- STAT+: NIH to study Ozempic as long Covid treatment · [STAT](https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss) · fri 1:36pm
+- STAT+: BioNTech’s deal with founders’ new startup falls apart · [STAT](https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss) · fri 10:39am
+- STAT+: Up and down the ladder: The latest comings and goings · [STAT](https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss) · fri 9:53am
+- STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss) · fri 9:19am
 ### Sports
-- A Houston NHL franchise will now cost a lot more. When could it happen? That remains uncertain. · [Yahoo Sports](https://sports.yahoo.com/nhl/articles/houston-nhl-franchise-now-cost-013651031.html) · thu 8:36pm
-- Bulls&#39; Caleb Wilson is &#39;almost&#39; ready for next step in injury rehab · [Yahoo Sports](https://sports.yahoo.com/nba/articles/bulls-caleb-wilson-almost-ready-013606804.html) · thu 8:36pm
-- Denzel Boston logs limited practice Thursday · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/denzel-boston-logs-limited-practice-013431026.html) · thu 8:34pm
-- Raiders star Maxx Crosby returns to practice with back injury before Chargers game · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/raiders-star-maxx-crosby-returns-013426493.html) · thu 8:34pm
-- Buccaneers vs. Ravens: Thursday injury report · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/buccaneers-vs-ravens-thursday-injury-013255826.html) · thu 8:32pm
+- Fury-AJ ring-walks coming up after Bakole stuns Wilder · [Yahoo Sports](https://sports.yahoo.com/boxing/articles/fury-v-joshua-countdown-british-223441544.html) · fri 8:32pm
+- Chris Fowler explains why he rarely shares his Heisman vote · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/chris-fowler-explains-why-rarely-013009780.html) · fri 8:30pm
+- Kentucky adds brother of current Wildcat to 2027 class · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/kentucky-adds-brother-current-wildcat-013003760.html) · fri 8:30pm
+- Tyson Fury vs. Anthony Joshua live fight updates, results, highlights from 2026 Netflix boxing event · [Yahoo Sports](https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-190001712.html) · fri 8:30pm
+- 49ers-Rams roundtable: Is Brock Purdy an elite QB? How big is George Kittle&#39;s comeback? · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/49ers-rams-roundtable-brock-purdy-012855297.html) · fri 8:28pm
 
 ## Source status
 - All sources OK
