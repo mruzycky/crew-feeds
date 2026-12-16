@@ -1,47 +1,56 @@
 ---
-date: 2026-12-15
-generated_utc: 2026-12-16T03:48Z
+date: 2026-12-16
+generated_utc: 2026-12-16T19:00Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Tuesday, Dec 15, 2026
+# Crew feed · Wednesday, Dec 16, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Tonight**: 36°F · Rain Showers Likely · wind 9 to 13 mph NW · precip 67%
-  - Rain showers likely before 1am. Mostly cloudy, with a low around 36. Northwest wind 9 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.
-- **Wednesday**: 44°F · Mostly Sunny · wind 13 to 20 mph W · precip 9%
-  - Mostly sunny, with a high near 44. West wind 13 to 20 mph, with gusts as high as 35 mph.
-- **Wednesday Night**: 26°F · Clear · wind 2 to 14 mph W · precip 7%
-  - Clear, with a low around 26. West wind 2 to 14 mph, with gusts as high as 26 mph.
+- **This Afternoon**: 45°F · Mostly Sunny · wind 15 to 18 mph W · precip 4%
+  - Mostly sunny, with a high near 45. West wind 15 to 18 mph, with gusts as high as 41 mph.
+- **Tonight**: 27°F · Clear · wind 2 to 13 mph W
+  - Clear, with a low around 27. West wind 2 to 13 mph, with gusts as high as 29 mph.
+- **Thursday**: 44°F · Sunny · wind 0 to 9 mph S · precip 2%
+  - Sunny, with a high near 44. South wind 0 to 9 mph.
 
-### Glenelg 2–7pm
-- Hourly window not available yet.
+### Glenelg 2–7pm (hourly)
+- Flags: none
+
+| Time | Temp | Sky | Wind | Precip |
+|---|---|---|---|---|
+| 2pm | 43° · wind chill 34° | Partly Sunny | 20 mph | 2% |
+| 3pm | 41° · wind chill 32° | Mostly Sunny | 20 mph | 1% |
+| 4pm | 40° · wind chill 31° | Sunny | 18 mph | 1% |
+| 5pm | 38° · wind chill 29° | Sunny | 16 mph | 1% |
+| 6pm | 35° · wind chill 25° | Clear | 15 mph | 0% |
+| 7pm | 37° · wind chill 29° | Clear | 13 mph | 0% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Trump closes G20 summit saying Putin wants a deal, but Zelensky does not · [BBC World](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss) · tue 9:34pm
-- Supreme Court denies Washington teen's request to ban trans athletes in school sports · [NPR](https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state) · tue 9:03pm
-- G20 exposes rifts between Trump and allies on Russia · [BBC World](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss) · tue 8:44pm
-- Ballet helps children in Nairobi's biggest slum leap towards their dreams · [BBC World](https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss) · tue 7:25pm
-- They built a $200m migrant bail empire - now they face disturbing allegations of abuse · [BBC World](https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss) · tue 7:23pm
+- A blue 5-gallon bucket went viral over the weekend. Yep, a bucket · [NPR](https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail) · wed 1:37pm
+- US prosecutors re-file child sex abuse charges against actor Timothy Busfield · [BBC World](https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss) · wed 1:10pm
+- Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says · [BBC World](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss) · wed 1:08pm
+- Florida couple charged after pet raccoon kills baby at nursery · [BBC World](https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss) · wed 12:46pm
+- Cuba says it is releasing more than 700 prisoners ahead of Christmas · [BBC World](https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss) · wed 12:45pm
 ### Politics
+- What can a Democrat-controlled Congress do with Trump in the White House? · [NPR](https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house) · wed 11:45am
+- Officer charged with murder in death of Alex Pretti. And, takeaways from G20 · [NPR](https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick) · wed 7:21am
+- 'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer · [NPR](https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine) · wed 5:00am
+- Speaker Mike Johnson delivers farewell speech · [NPR](https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech) · wed 4:04am
 - Supreme Court denies Washington teen's request to ban trans athletes in school sports · [NPR](https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state) · tue 9:03pm
-- BBC lawyers to question Trump under oath next month in defamation case · [NPR](https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit) · tue 5:37pm
-- Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability · [NPR](https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability) · tue 5:06pm
-- Takeaways from the Trump-hosted G20 summit · [NPR](https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways) · tue 12:01pm
-- G20 begins with notable absences. And, teen to be charged as adult in Liang killing · [NPR](https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai) · tue 7:31am
 ### Health
-- STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise · [STAT](https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss) · tue 3:29pm
-- STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms · [STAT](https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss) · tue 1:56pm
-- STAT+: FDA grants broad approval to Grail’s cancer detection blood test · [STAT](https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss) · tue 11:45am
-- STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors · [STAT](https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss) · tue 11:27am
-- STAT+: Novartis drug cleared for severe autoimmune disease · [STAT](https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss) · tue 10:28am
+- STAT+: Were your 2026 health AI predictions right? · [STAT](https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss) · wed 1:26pm
+- STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status · [STAT](https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss) · wed 1:20pm
+- STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals · [STAT](https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss) · wed 12:07pm
+- A new maternity billing system starts Jan. 1 and it's no bundle of joy · [NPR](https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability) · wed 11:32am
+- STAT+: Medicare’s obesity drug pilot is taking off, but unequally · [STAT](https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss) · wed 9:40am
 ### Sports
-- Deebo Samuel points to what makes 49ers’ WR room so special · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/deebo-samuel-points-makes-49ers-034103001.html) · tue 10:41pm
-- Payne scores 27 on 10-of-10 shooting, Maryland scores 64 second-half points in win over Morgan St. · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/payne-scores-27-10-10-033759140.html) · tue 10:37pm
-- Franks&#39; 15 lead St. Thomas past UCSD 81-63 · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/franks-15-lead-st-thomas-033717295.html) · tue 10:37pm
-- Postava notches shutout in 2nd career start, Red Wings end 7-game slide with 3-0 win over Kings · [Yahoo Sports](https://sports.yahoo.com/nhl/articles/postava-notches-shutout-2nd-career-033654276.html) · tue 10:36pm
-- Devils Streak Snapped with 3-2 Loss to the Rangers · [Yahoo Sports](https://sports.yahoo.com/nhl/articles/devils-streak-snapped-3-2-033645898.html) · tue 10:36pm
+- Warriors, Blazers, Hawks, Raptors, 76ers teams to watch for Anthony Davis · [Yahoo Sports](https://sports.yahoo.com/nba/articles/warriors-blazers-hawks-raptors-76ers-185319777.html) · wed 1:53pm
+- Houston Rockets coach Ime Udoka fined $50,000 for &#39;profane and derogatory&#39; language toward referees · [Yahoo Sports](https://sports.yahoo.com/nba/articles/houston-rockets-coach-ime-udoka-185124063.html) · wed 1:51pm
+- Rockets head coach Ime Udoka has been fined $50K by the NBA for directing profane and derogatory language toward game officials and failing · [Yahoo Sports](https://sports.yahoo.com/nba/articles/rockets-head-coach-ime-udoka-185109662.html) · wed 1:51pm
+- Who isn&#39;t nostalgic over Chip Kelly&#39;s Oregon return? Chip Kelly | Bill Oram · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/isnt-nostalgic-over-chip-kellys-221945052.html) · wed 1:50pm
+- Last-second layup puts Beavers over the edge vs. Arizona State · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/last-second-layup-puts-beavers-073043817.html) · wed 1:50pm
 
 ## Source status
 - All sources OK
