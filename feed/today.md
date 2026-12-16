@@ -1,54 +1,47 @@
 ---
 date: 2026-12-15
-generated_utc: 2026-12-15T05:22Z
+generated_utc: 2026-12-16T03:48Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
 # Crew feed · Tuesday, Dec 15, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Overnight**: 59°F · Patchy Fog · wind 8 mph SW · precip 39%
-  - Patchy fog and a slight chance of rain before 4am, then a chance of rain and patchy fog. Cloudy, with a low around 59. Southwest wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.
-- **Tuesday**: 66°F · Light Rain then Rain Showers · wind 6 to 9 mph W · precip 79%
-  - Rain and patchy fog before noon, then rain showers. Cloudy. High near 66, with temperatures falling to around 57 in the afternoon. West wind 6 to 9 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.
-- **Tuesday Night**: 36°F · Rain Showers · wind 7 to 12 mph NW · precip 78%
-  - Rain showers before 1am. Mostly cloudy, with a low around 36. Northwest wind 7 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.
+- **Tonight**: 36°F · Rain Showers Likely · wind 9 to 13 mph NW · precip 67%
+  - Rain showers likely before 1am. Mostly cloudy, with a low around 36. Northwest wind 9 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.
+- **Wednesday**: 44°F · Mostly Sunny · wind 13 to 20 mph W · precip 9%
+  - Mostly sunny, with a high near 44. West wind 13 to 20 mph, with gusts as high as 35 mph.
+- **Wednesday Night**: 26°F · Clear · wind 2 to 14 mph W · precip 7%
+  - Clear, with a low around 26. West wind 2 to 14 mph, with gusts as high as 26 mph.
 
-### Glenelg 2–7pm (hourly)
-- Flags: none
-
-| Time | Temp | Sky | Wind | Precip |
-|---|---|---|---|---|
-| 2pm | 60° | Rain Showers Likely | 8 mph | 59% |
-| 3pm | 58° | Rain Showers Likely | 8 mph | 62% |
-| 4pm | 56° | Rain Showers | 9 mph | 80% |
-| 5pm | 55° | Rain Showers Likely | 9 mph | 71% |
-| 6pm | 53° | Rain Showers | 10 mph | 75% |
-| 7pm | 51° | Rain Showers Likely | 10 mph | 56% |
+### Glenelg 2–7pm
+- Hourly window not available yet.
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 · [BBC World](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss) · mon 11:15pm
-- 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 · [BBC World](https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss) · mon 11:14pm
-- US signs trade deals with Vietnam and India at G20 · [BBC World](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss) · mon 11:05pm
-- First major redesign of euro banknotes revealed · [BBC World](https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss) · mon 9:21pm
-- Guterres laments deepening conflict and division in farewell to United Nations · [BBC World](https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss) · mon 9:18pm
+- Trump closes G20 summit saying Putin wants a deal, but Zelensky does not · [BBC World](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss) · tue 9:34pm
+- Supreme Court denies Washington teen's request to ban trans athletes in school sports · [NPR](https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state) · tue 9:03pm
+- G20 exposes rifts between Trump and allies on Russia · [BBC World](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss) · tue 8:44pm
+- Ballet helps children in Nairobi's biggest slum leap towards their dreams · [BBC World](https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss) · tue 7:25pm
+- They built a $200m migrant bail empire - now they face disturbing allegations of abuse · [BBC World](https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss) · tue 7:23pm
 ### Politics
-- White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook · [NPR](https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook) · mon 6:47pm
-- Supreme Court leaves in place laws requiring Ten Commandments in public schools · [NPR](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments) · mon 5:01pm
-- Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook · [NPR](https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing) · mon 7:02am
+- Supreme Court denies Washington teen's request to ban trans athletes in school sports · [NPR](https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state) · tue 9:03pm
+- BBC lawyers to question Trump under oath next month in defamation case · [NPR](https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit) · tue 5:37pm
+- Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability · [NPR](https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability) · tue 5:06pm
+- Takeaways from the Trump-hosted G20 summit · [NPR](https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways) · tue 12:01pm
+- G20 begins with notable absences. And, teen to be charged as adult in Liang killing · [NPR](https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai) · tue 7:31am
 ### Health
-- Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap · [STAT](https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss) · mon 5:32pm
-- STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’ · [STAT](https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss) · mon 4:20pm
-- STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder · [STAT](https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss) · mon 4:00pm
-- STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6 · [STAT](https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss) · mon 2:37pm
-- STAT+: Lilly’s GLP-1 pill wins another FDA approval · [STAT](https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss) · mon 12:53pm
+- STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise · [STAT](https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss) · tue 3:29pm
+- STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms · [STAT](https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss) · tue 1:56pm
+- STAT+: FDA grants broad approval to Grail’s cancer detection blood test · [STAT](https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss) · tue 11:45am
+- STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors · [STAT](https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss) · tue 11:27am
+- STAT+: Novartis drug cleared for severe autoimmune disease · [STAT](https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss) · tue 10:28am
 ### Sports
-- Jaguars QB Trevor Lawrence enters concussion protocol · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-enters-051349444.html) · tue 12:13am
-- David Warner isn&#39;t happy with Pat Cummins&#39; &#39;narrative&#39; despite Australian captain&#39;s stance on Sandpapergate punishment · [Yahoo Sports](https://sports.yahoo.com/cricket/articles/david-warner-isnt-happy-pat-051309002.html) · tue 12:13am
-- Browns&#39; offensive line is finally hitting its stride · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/browns-offensive-line-finally-hitting-020322533.html) · tue 12:10am
-- Should the Cavs ‘blow it up?’ What would that even look like? — Chris Fedor · [Yahoo Sports](https://sports.yahoo.com/nba/articles/cavs-blow-even-look-chris-155618870.html) · tue 12:10am
-- How Shedeur Sanders, Raheim Sanders, and the rest of the Browns offense graded vs. the Falcons · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/shedeur-sanders-raheim-sanders-rest-153604320.html) · tue 12:10am
+- Deebo Samuel points to what makes 49ers’ WR room so special · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/deebo-samuel-points-makes-49ers-034103001.html) · tue 10:41pm
+- Payne scores 27 on 10-of-10 shooting, Maryland scores 64 second-half points in win over Morgan St. · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/payne-scores-27-10-10-033759140.html) · tue 10:37pm
+- Franks&#39; 15 lead St. Thomas past UCSD 81-63 · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/franks-15-lead-st-thomas-033717295.html) · tue 10:37pm
+- Postava notches shutout in 2nd career start, Red Wings end 7-game slide with 3-0 win over Kings · [Yahoo Sports](https://sports.yahoo.com/nhl/articles/postava-notches-shutout-2nd-career-033654276.html) · tue 10:36pm
+- Devils Streak Snapped with 3-2 Loss to the Rangers · [Yahoo Sports](https://sports.yahoo.com/nhl/articles/devils-streak-snapped-3-2-033645898.html) · tue 10:36pm
 
 ## Source status
 - All sources OK
