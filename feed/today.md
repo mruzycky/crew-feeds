@@ -1,56 +1,56 @@
 ---
-date: 2026-12-17
-generated_utc: 2026-12-17T15:13Z
+date: 2026-12-18
+generated_utc: 2026-12-18T15:08Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Thursday, Dec 17, 2026
+# Crew feed · Friday, Dec 18, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Today**: 45°F · Sunny · wind 1 to 9 mph S
-  - Sunny, with a high near 45. South wind 1 to 9 mph.
-- **Tonight**: 30°F · Partly Cloudy · wind 3 mph SW · precip 13%
-  - Partly cloudy, with a low around 30. Southwest wind around 3 mph.
-- **Friday**: 48°F · Sunny · wind 2 to 10 mph W · precip 4%
-  - Sunny, with a high near 48. West wind 2 to 10 mph.
+- **Today**: 50°F · Partly Sunny · wind 5 to 10 mph W · precip 2%
+  - Partly sunny, with a high near 50. West wind 5 to 10 mph, with gusts as high as 18 mph.
+- **Tonight**: 29°F · Mostly Cloudy · wind 3 to 7 mph NW
+  - Mostly cloudy, with a low around 29. Northwest wind 3 to 7 mph.
+- **Saturday**: 43°F · Partly Sunny · wind 3 to 7 mph NW
+  - Partly sunny, with a high near 43. Northwest wind 3 to 7 mph.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 42° · wind chill 36° | Sunny | 10 mph | 0% |
-| 3pm | 42° · wind chill 37° | Sunny | 9 mph | 0% |
-| 4pm | 43° · wind chill 39° | Sunny | 7 mph | 0% |
-| 5pm | 40° · wind chill 36° | Mostly Sunny | 6 mph | 0% |
-| 6pm | 38° · wind chill 34° | Clear | 5 mph | 0% |
-| 7pm | 37° | Partly Cloudy | 3 mph | 5% |
+| 2pm | 47° · wind chill 42° | Mostly Cloudy | 12 mph | 3% |
+| 3pm | 46° · wind chill 40° | Mostly Cloudy | 12 mph | 3% |
+| 4pm | 46° · wind chill 41° | Mostly Cloudy | 10 mph | 0% |
+| 5pm | 44° · wind chill 39° | Mostly Cloudy | 9 mph | 0% |
+| 6pm | 41° · wind chill 36° | Mostly Cloudy | 8 mph | 0% |
+| 7pm | 38° · wind chill 33° | Mostly Cloudy | 7 mph | 0% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says · [BBC World](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss) · thu 9:55am
-- Seven missing after fire breaks out on tanker off Djibouti's coast · [BBC World](https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss) · thu 9:42am
-- TikTok fined €1.9bn and told to stop 'addictive features' · [BBC World](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss) · thu 9:03am
-- Pilots were warned of bad weather before fatal Florida jet crash · [BBC World](https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss) · thu 8:52am
-- Israel's new government condemned for advancing plans for 3,000 settler homes · [BBC World](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss) · thu 8:27am
+- Ukraine strikes Russian bridge to Crimea, Russia says · [BBC World](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss) · fri 9:44am
+- US fans enjoy 'Dunesday' as blockbuster films released on same day · [BBC World](https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss) · fri 9:21am
+- Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk · [NPR](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk) · fri 9:15am
+- 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy · [NPR](https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt) · fri 9:01am
+- German states back commission to assess possible AfD ban · [BBC World](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss) · fri 9:01am
 ### Politics
-- Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case · [NPR](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick) · thu 7:13am
-- Federal prisons are at a breaking point. The head of the system says he has a plan · [NPR](https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director) · thu 5:00am
-- WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal · [NPR](https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia) · thu 5:00am
-- Swing voters weigh in on Nvidia scandal · [NPR](https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal) · thu 4:25am
-- Former U.S.trade official discusses Lutnick's role in Nvidia and export controls · [NPR](https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls) · thu 4:20am
+- The organization Charlie Kirk founded looks to a post-Trump future · [NPR](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future) · fri 8:03am
+- Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing · [NPR](https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony) · fri 7:24am
+- Large states say they won't enforce the federal hemp THC ban. How will that work? · [NPR](https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce) · fri 5:00am
+- Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss · [NPR](https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo) · fri 5:00am
+- Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case · [NPR](https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case) · thu 6:28pm
 ### Health
-- STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules · [STAT](https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss) · thu 9:40am
-- STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss) · thu 9:35am
-- STAT+: Epic’s lobbying over AI laws in its home state · [STAT](https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss) · thu 8:59am
-- When is Tamiflu actually effective? New research puts antiviral to test · [STAT](https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss) · thu 8:22am
-- How to stop trying to fix yourself and unlock contentment · [NPR](https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger) · thu 7:00am
+- What to expect in biotech in 2027 · [STAT](https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss) · fri 9:56am
+- STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss) · fri 9:47am
+- JAMA expresses concern over ‘Havana syndrome’ investigations · [STAT](https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss) · fri 8:00am
+- Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 · [NPR](https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026) · fri 5:00am
+- Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better · [STAT](https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss) · fri 4:30am
 ### Sports
-- Shedeur Sanders’ 30-of-33 Game vs. Falcons Was No Easy Task · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/shedeur-sanders-30-33-game-150551036.html) · thu 10:05am
-- Tennessee Titans vs. Indianapolis Colts: NFL experts make Week 15 picks · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/tennessee-titans-vs-indianapolis-colts-150410263.html) · thu 10:04am
-- Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje · [Yahoo Sports](https://sports.yahoo.com/mma/articles/ilia-topuria-admits-throwing-punches-150354337.html) · thu 10:03am
-- Trackhouse confirms Raul Fernandez&#39;s exit as factory Ducati move beckons · [Yahoo Sports](https://sports.yahoo.com/general/articles/trackhouse-confirms-raul-fernandezs-exit-150351912.html) · thu 10:03am
-- Where to watch Auburn vs. Jackson State today: TV channel, streaming info · [Yahoo Sports](https://sports.yahoo.com/womens-college-basketball/articles/where-watch-auburn-vs-jackson-150326049.html) · thu 10:03am
+- Why Amazon&#39;s get-out with Kirk Herbstreit may not tempt Sean McVay · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/why-amazons-kirk-herbstreit-may-150500984.html) · fri 10:05am
+- Mauricio Pochettino insists relegation-fighting Man Utd remain more attractive than &#39;90% of clubs in the world&#39; ahead of January window · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/mauricio-pochettino-insists-relegation-fighting-150427322.html) · fri 10:04am
+- Expert Picks: Longhorns Wire staff predict Texas vs. Boise State CFP · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/expert-picks-longhorns-wire-staff-150301884.html) · fri 10:03am
+- Julian Phillips update for Rockets vs. Grizzlies · [Yahoo Sports](https://sports.yahoo.com/nba/articles/julian-phillips-rockets-vs-grizzlies-150152511.html) · fri 10:01am
+- Austin Reaves on what led to his season-high 10 rebounds on Wednesday · [Yahoo Sports](https://sports.yahoo.com/nba/articles/austin-reaves-led-season-high-150146479.html) · fri 10:01am
 
 ## Source status
 - All sources OK
