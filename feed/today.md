@@ -1,56 +1,56 @@
 ---
-date: 2026-12-18
-generated_utc: 2026-12-18T15:08Z
+date: 2026-12-21
+generated_utc: 2026-12-21T17:59Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Friday, Dec 18, 2026
+# Crew feed · Monday, Dec 21, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Today**: 50°F · Partly Sunny · wind 5 to 10 mph W · precip 2%
-  - Partly sunny, with a high near 50. West wind 5 to 10 mph, with gusts as high as 18 mph.
-- **Tonight**: 29°F · Mostly Cloudy · wind 3 to 7 mph NW
-  - Mostly cloudy, with a low around 29. Northwest wind 3 to 7 mph.
-- **Saturday**: 43°F · Partly Sunny · wind 3 to 7 mph NW
-  - Partly sunny, with a high near 43. Northwest wind 3 to 7 mph.
+- **This Afternoon**: 54°F · Mostly Sunny · wind 6 to 13 mph W · precip 1%
+  - Mostly sunny, with a high near 54. West wind 6 to 13 mph, with gusts as high as 23 mph.
+- **Tonight**: 32°F · Mostly Clear · wind 3 mph NW · precip 1%
+  - Mostly clear, with a low around 32. Northwest wind around 3 mph.
+- **Tuesday**: 51°F · Mostly Sunny · wind 0 to 7 mph E · precip 1%
+  - Mostly sunny, with a high near 51. East wind 0 to 7 mph.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 47° · wind chill 42° | Mostly Cloudy | 12 mph | 3% |
-| 3pm | 46° · wind chill 40° | Mostly Cloudy | 12 mph | 3% |
-| 4pm | 46° · wind chill 41° | Mostly Cloudy | 10 mph | 0% |
-| 5pm | 44° · wind chill 39° | Mostly Cloudy | 9 mph | 0% |
-| 6pm | 41° · wind chill 36° | Mostly Cloudy | 8 mph | 0% |
-| 7pm | 38° · wind chill 33° | Mostly Cloudy | 7 mph | 0% |
+| 2pm | 52° | Mostly Sunny | 12 mph | 1% |
+| 3pm | 52° | Mostly Sunny | 10 mph | 1% |
+| 4pm | 50° · wind chill 47° | Sunny | 8 mph | 1% |
+| 5pm | 47° · wind chill 44° | Sunny | 6 mph | 1% |
+| 6pm | 45° · wind chill 42° | Clear | 5 mph | 1% |
+| 7pm | 41° · wind chill 38° | Clear | 5 mph | 1% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Ukraine strikes Russian bridge to Crimea, Russia says · [BBC World](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss) · fri 9:44am
-- US fans enjoy 'Dunesday' as blockbuster films released on same day · [BBC World](https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss) · fri 9:21am
-- Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk · [NPR](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk) · fri 9:15am
-- 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy · [NPR](https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt) · fri 9:01am
-- German states back commission to assess possible AfD ban · [BBC World](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss) · fri 9:01am
+- Thousands without power in northwest US as winter storm threatens Christmas travel · [BBC World](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss) · mon 12:47pm
+- Greenland's PM says plan made in case he was seized by US · [BBC World](https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss) · mon 11:47am
+- China vows measures against US laws to restrict AI chip exports · [BBC World](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss) · mon 10:54am
+- 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge · [BBC World](https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss) · mon 10:23am
+- OpenAI shuts down AI model after it created virtual world for 'wedding' · [BBC World](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss) · mon 9:53am
 ### Politics
-- The organization Charlie Kirk founded looks to a post-Trump future · [NPR](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future) · fri 8:03am
-- Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing · [NPR](https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony) · fri 7:24am
-- Large states say they won't enforce the federal hemp THC ban. How will that work? · [NPR](https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce) · fri 5:00am
-- Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss · [NPR](https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo) · fri 5:00am
-- Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case · [NPR](https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case) · thu 6:28pm
+- GOP-led Congress tackles its last priorities. And, Israel's protests turn violent · [NPR](https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent) · mon 7:10am
+- Trump faces pushback from his own party on major issues · [NPR](https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues) · mon 7:10am
+- GOP strategist on how Trump might adjust as Democrats take control of Congress · [NPR](https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress) · mon 7:10am
+- Turning Point USA event reveals division over the GOP's future · [NPR](https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event) · mon 7:10am
+- A new generation of conservatives face an uncertain future after Trump · [NPR](https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump) · mon 5:00am
 ### Health
-- What to expect in biotech in 2027 · [STAT](https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss) · fri 9:56am
-- STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss) · fri 9:47am
-- JAMA expresses concern over ‘Havana syndrome’ investigations · [STAT](https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss) · fri 8:00am
-- Measles, AI and robots, unspent HIV money: Our top global health stories of 2026 · [NPR](https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026) · fri 5:00am
-- Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better · [STAT](https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss) · fri 4:30am
+- NIH launches first long Covid drug trial for young people · [STAT](https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss) · mon 12:53pm
+- STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth · [STAT](https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss) · mon 10:37am
+- STAT+: FDA raises concerns about bias with Praxis trial · [STAT](https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss) · mon 9:51am
+- New cases of the coronavirus MERS confirmed in China, raising questions about spread · [STAT](https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss) · mon 9:46am
+- STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more · [STAT](https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss) · mon 9:41am
 ### Sports
-- Why Amazon&#39;s get-out with Kirk Herbstreit may not tempt Sean McVay · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/why-amazons-kirk-herbstreit-may-150500984.html) · fri 10:05am
-- Mauricio Pochettino insists relegation-fighting Man Utd remain more attractive than &#39;90% of clubs in the world&#39; ahead of January window · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/mauricio-pochettino-insists-relegation-fighting-150427322.html) · fri 10:04am
-- Expert Picks: Longhorns Wire staff predict Texas vs. Boise State CFP · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/expert-picks-longhorns-wire-staff-150301884.html) · fri 10:03am
-- Julian Phillips update for Rockets vs. Grizzlies · [Yahoo Sports](https://sports.yahoo.com/nba/articles/julian-phillips-rockets-vs-grizzlies-150152511.html) · fri 10:01am
-- Austin Reaves on what led to his season-high 10 rebounds on Wednesday · [Yahoo Sports](https://sports.yahoo.com/nba/articles/austin-reaves-led-season-high-150146479.html) · fri 10:01am
+- KPRC sports reporter Nick Mantas announces departure after a year at Houston station · [Yahoo Sports](https://sports.yahoo.com/general/articles/kprc-sports-reporter-nick-mantas-175715673.html) · mon 12:57pm
+- Victor Wembanyama rookie card sells for $317,200 at auction · [Yahoo Sports](https://sports.yahoo.com/collectibles/articles/victor-wembanyama-rookie-card-sells-175639575.html) · mon 12:56pm
+- Jake Paul vs. Cedric Doumbe full fight card, rules, start time, ring walks, odds, how to watch Thursday&#39;s fight · [Yahoo Sports](https://sports.yahoo.com/boxing/article/jake-paul-vs-cedric-doumbe-full-fight-card-rules-start-time-ring-walks-odds-how-to-watch-thursdays-fight-175558414.html) · mon 12:55pm
+- Transfer window offers slim hope to rock-bottom Man Utd · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/transfer-window-offers-slim-hope-122031914.html) · mon 12:55pm
+- Did Louisville and Kentucky basketball make USA TODAY Sports coaches poll? See rankings · [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/did-louisville-kentucky-basketball-usa-175225945.html) · mon 12:52pm
 
 ## Source status
 - All sources OK
