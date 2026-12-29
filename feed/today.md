@@ -1,56 +1,56 @@
 ---
-date: 2026-12-28
-generated_utc: 2026-12-28T19:15Z
+date: 2026-12-29
+generated_utc: 2026-12-29T16:38Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Monday, Dec 28, 2026
+# Crew feed · Tuesday, Dec 29, 2026
 
 ## Weather
 ### Elkridge, MD
-- **This Afternoon**: 46°F · Light Rain · wind 26 mph NW · precip 100%
-  - Rain. Cloudy, with a high near 46. Northwest wind around 26 mph, with gusts as high as 52 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.
-- **Tonight**: 36°F · Light Rain Likely then Mostly Cloudy · wind 12 to 22 mph NW · precip 67%
-  - Rain likely before 9pm. Mostly cloudy, with a low around 36. Northwest wind 12 to 22 mph, with gusts as high as 44 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.
-- **Tuesday**: 48°F · Mostly Sunny · wind 5 to 9 mph W · precip 3%
-  - Mostly sunny, with a high near 48. West wind 5 to 9 mph, with gusts as high as 20 mph.
+- **Today**: 48°F · Mostly Cloudy · wind 3 to 8 mph NW · precip 5%
+  - Mostly cloudy, with a high near 48. Northwest wind 3 to 8 mph.
+- **Tonight**: 34°F · Light Rain · wind 2 to 8 mph NW · precip 76%
+  - Rain before 3am. Mostly cloudy, with a low around 34. Northwest wind 2 to 8 mph, with gusts as high as 18 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.
+- **Wednesday**: 45°F · Sunny · wind 8 to 12 mph NW · precip 1%
+  - Sunny, with a high near 45. Northwest wind 8 to 12 mph, with gusts as high as 21 mph. New rainfall amounts less than a tenth of an inch possible.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 42° · wind chill 31° | Light Rain | 31 mph | 100% |
-| 3pm | 42° · wind chill 31° | Light Rain | 30 mph | 98% |
-| 4pm | 42° · wind chill 32° | Light Rain | 28 mph | 89% |
-| 5pm | 42° · wind chill 32° | Light Rain | 26 mph | 75% |
-| 6pm | 41° · wind chill 31° | Light Rain Likely | 24 mph | 58% |
-| 7pm | 41° · wind chill 31° | Light Rain Likely | 23 mph | 61% |
+| 2pm | 45° · wind chill 42° | Mostly Cloudy | 6 mph | 3% |
+| 3pm | 45° · wind chill 42° | Cloudy | 6 mph | 1% |
+| 4pm | 45° · wind chill 42° | Cloudy | 5 mph | 2% |
+| 5pm | 44° | Cloudy | 3 mph | 5% |
+| 6pm | 42° | Slight Chance Light Rain | 3 mph | 20% |
+| 7pm | 41° | Chance Light Rain | 3 mph | 54% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- Photos: See the aftermath and reaction to U.S. strikes on Cuba · [NPR](https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba) · mon 11:42am
-- Why has the US struck Cuba and what do we know so far? · [BBC World](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss) · mon 11:36am
-- World leaders react to U.S. attack on Cuba, predominantly with condemnation · [NPR](https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba) · mon 10:00am
-- Cuban drone pictures shared by US 'underwhelming' - analyst · [BBC World](https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss) · mon 9:47am
-- Why has the US launched an attack on Cuba? · [BBC World](https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss) · mon 9:19am
+- 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race) · tue 10:52am
+- How the rivalry between the US and Cuba began · [BBC World](https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss) · tue 10:02am
+- One dead and five injured after California Sikh temple shooting · [BBC World](https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss) · tue 9:27am
+- Ukrainian pilot among four killed in plane crash near Nigerian airport · [BBC World](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss) · tue 8:52am
+- US strike on Havana in maps and images · [BBC World](https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss) · tue 8:34am
 ### Politics
-- World leaders react to U.S. attack on Cuba, predominantly with condemnation · [NPR](https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba) · mon 10:00am
-- Singapore charges Megaspeed for alleged transfers of Nvidia AI chips · [NPR](https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips) · mon 6:48am
-- Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026 · [NPR](https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions) · mon 5:00am
-- SNAP and Medicaid changes could affect millions. What can the new Congress do? · [NPR](https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do) · mon 4:45am
-- Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips · [NPR](https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips) · mon 1:31am
+- 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race) · tue 10:52am
+- Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba) · tue 6:47am
+- U.N. Security Council to hold emergency meeting on Trump's Cuba attack · [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) · tue 6:20am
+- Red Cross deal renews scrutiny over Trump's presidential library foundation donations · [NPR](https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny) · tue 5:00am
+- Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading) · tue 5:00am
 ### Health
-- Doctors describe their own distress trying to treat immigrant patients fearful of ICE · [NPR](https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury) · mon 5:00am
-- Lost your mojo? Take inspiration from these resolute humans we profiled in 2026 · [NPR](https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health) · mon 5:00am
-- Could GLP-1s be a longevity drug — or is the hype ahead of the science? · [NPR](https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease) · mon 5:00am
-- Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic · [STAT](https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss) · mon 4:30am
-- Opinion: HIV prevention is being held back by American health policy · [STAT](https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss) · mon 4:30am
+- Health economist discusses the annual influx in gym memberships in the new year · [NPR](https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year) · tue 4:44am
+- Opinion: We taught Americans to quit smoking. We can do the same for drugs · [STAT](https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss) · tue 4:30am
+- STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence · [STAT](https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss) · tue 4:30am
+- 3 questions about drug and addiction policy to watch · [STAT](https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss) · tue 4:30am
+- Opinion: STAT+: Why I’m so hopeful about the future of dementia · [STAT](https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss) · tue 12:30am
 ### Sports
-- NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week · [Yahoo Sports](https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html) · mon 2:05pm
-- Jaguars’ Jourdan Lewis escalates George Pickens beef after beating Cowboys, and WR won’t let it slide · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/jaguars-jourdan-lewis-escalates-george-190450998.html) · mon 2:04pm
-- Not easy to stop in-form &#39;friend&#39; McPake - Valakari · [Yahoo Sports](https://sports.yahoo.com/soccer/articles/not-easy-stop-form-friend-190400839.html) · mon 2:04pm
-- Ed Werder puts Shannon Sharpe on blast for his ‘blatantly false’ Jerry Jones rant about Cowboys · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/ed-werder-puts-shannon-sharpe-190332936.html) · mon 2:03pm
-- Golf Skills Rusty? The Bird Academy Is Here To Help · [Yahoo Sports](https://sports.yahoo.com/golf/articles/golf-skills-rusty-bird-academy-190110309.html) · mon 2:01pm
+- Giants QB JJ McCarthy reportedly fractured his thumb and will miss the team&#39;s Week 17 game that could clinch the NFC East · [Yahoo Sports](https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-and-will-miss-the-teams-week-17-game-that-could-clinch-the-nfc-east-163007255.html) · tue 11:30am
+- Rose Bowl braces for flood watch ahead of Texas vs. Wake Forest · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/rose-bowl-braces-flood-watch-162847296.html) · tue 11:28am
+- Commanders&#39; defense made the Vikings abandon the run on final drive · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/commanders-defense-made-vikings-abandon-162526520.html) · tue 11:25am
+- Week 17 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 35-1 · [CBS Sports](https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-17-2026/) · tue 11:24am
+- Former Badgers star reaches major NFL milestone in third NFL season · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/former-badgers-star-reaches-major-162329487.html) · tue 11:23am
 
 ## Source status
 - All sources OK
