@@ -1,56 +1,56 @@
 ---
-date: 2026-12-29
-generated_utc: 2026-12-29T16:38Z
+date: 2026-12-30
+generated_utc: 2026-12-30T17:06Z
 sources: National Weather Service (api.weather.gov), NPR, BBC, STAT, CBS Sports, Yahoo Sports RSS
 ---
-# Crew feed · Tuesday, Dec 29, 2026
+# Crew feed · Wednesday, Dec 30, 2026
 
 ## Weather
 ### Elkridge, MD
-- **Today**: 48°F · Mostly Cloudy · wind 3 to 8 mph NW · precip 5%
-  - Mostly cloudy, with a high near 48. Northwest wind 3 to 8 mph.
-- **Tonight**: 34°F · Light Rain · wind 2 to 8 mph NW · precip 76%
-  - Rain before 3am. Mostly cloudy, with a low around 34. Northwest wind 2 to 8 mph, with gusts as high as 18 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.
-- **Wednesday**: 45°F · Sunny · wind 8 to 12 mph NW · precip 1%
-  - Sunny, with a high near 45. Northwest wind 8 to 12 mph, with gusts as high as 21 mph. New rainfall amounts less than a tenth of an inch possible.
+- **This Afternoon**: 45°F · Partly Sunny · wind 7 to 12 mph NW
+  - Partly sunny, with a high near 45. Northwest wind 7 to 12 mph, with gusts as high as 22 mph.
+- **Tonight**: 27°F · Mostly Clear · wind 6 mph NW
+  - Mostly clear, with a low around 27. Northwest wind around 6 mph.
+- **Thursday**: 48°F · Sunny · wind 2 to 7 mph NW
+  - Sunny, with a high near 48. Northwest wind 2 to 7 mph.
 
 ### Glenelg 2–7pm (hourly)
 - Flags: none
 
 | Time | Temp | Sky | Wind | Precip |
 |---|---|---|---|---|
-| 2pm | 45° · wind chill 42° | Mostly Cloudy | 6 mph | 3% |
-| 3pm | 45° · wind chill 42° | Cloudy | 6 mph | 1% |
-| 4pm | 45° · wind chill 42° | Cloudy | 5 mph | 2% |
-| 5pm | 44° | Cloudy | 3 mph | 5% |
-| 6pm | 42° | Slight Chance Light Rain | 3 mph | 20% |
-| 7pm | 41° | Chance Light Rain | 3 mph | 54% |
+| 2pm | 43° · wind chill 37° | Partly Sunny | 12 mph | 0% |
+| 3pm | 43° · wind chill 37° | Mostly Sunny | 10 mph | 0% |
+| 4pm | 42° · wind chill 37° | Mostly Sunny | 9 mph | 0% |
+| 5pm | 39° · wind chill 33° | Sunny | 8 mph | 0% |
+| 6pm | 37° · wind chill 32° | Mostly Clear | 7 mph | 0% |
+| 7pm | 36° · wind chill 31° | Clear | 6 mph | 0% |
 
 ## Headlines (last 36 hours, newest first)
 ### Top
-- 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race) · tue 10:52am
-- How the rivalry between the US and Cuba began · [BBC World](https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss) · tue 10:02am
-- One dead and five injured after California Sikh temple shooting · [BBC World](https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss) · tue 9:27am
-- Ukrainian pilot among four killed in plane crash near Nigerian airport · [BBC World](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss) · tue 8:52am
-- US strike on Havana in maps and images · [BBC World](https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss) · tue 8:34am
+- Boss of Gucci owner apologises after saying they 'milk' big spenders like cows · [BBC World](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss) · wed 11:27am
+- Russia and Ukraine carry out deadly strikes ahead of new year ceasefire · [BBC World](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss) · wed 11:25am
+- Cuba 'will not kneel before the empire', President Díaz-Canel says · [BBC World](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss) · wed 11:12am
+- Bishop says more than 30 Christians beheaded in Mozambique · [BBC World](https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss) · wed 10:35am
+- Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio · [BBC World](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss) · wed 10:32am
 ### Politics
-- 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race) · tue 10:52am
-- Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba) · tue 6:47am
-- U.N. Security Council to hold emergency meeting on Trump's Cuba attack · [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) · tue 6:20am
-- Red Cross deal renews scrutiny over Trump's presidential library foundation donations · [NPR](https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny) · tue 5:00am
-- Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading · [NPR](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading) · tue 5:00am
+- Trump promises a 'free Cuba' at meeting of Latin American allies · [NPR](https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies) · wed 7:19am
+- Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba · [NPR](https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba) · wed 7:02am
+- Five moments that defined the U.S.-Cuba relationship · [NPR](https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship) · wed 5:45am
+- How the social safety net has shrunk under Trump · [NPR](https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net) · wed 5:00am
+- A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve · [NPR](https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction) · wed 5:00am
 ### Health
-- Health economist discusses the annual influx in gym memberships in the new year · [NPR](https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year) · tue 4:44am
-- Opinion: We taught Americans to quit smoking. We can do the same for drugs · [STAT](https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss) · tue 4:30am
-- STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence · [STAT](https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss) · tue 4:30am
-- 3 questions about drug and addiction policy to watch · [STAT](https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss) · tue 4:30am
-- Opinion: STAT+: Why I’m so hopeful about the future of dementia · [STAT](https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss) · tue 12:30am
+- Smoke shops seem to be popping up everywhere, as cities try to fight back · [NPR](https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore) · wed 5:00am
+- Fish, post offices and DIY fertilizer are part of the solution in 2026 · [NPR](https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses) · wed 5:00am
+- STAT+: 3 key issues to watch at the FDA in 2027 · [STAT](https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss) · wed 4:30am
+- Opinion: STAT readers’ hottest takes on medicine in 2026 · [STAT](https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss) · wed 4:30am
+- Opinion: How the U.S. medical school association thinks about AI · [STAT](https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss) · wed 4:30am
 ### Sports
-- Giants QB JJ McCarthy reportedly fractured his thumb and will miss the team&#39;s Week 17 game that could clinch the NFC East · [Yahoo Sports](https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-and-will-miss-the-teams-week-17-game-that-could-clinch-the-nfc-east-163007255.html) · tue 11:30am
-- Rose Bowl braces for flood watch ahead of Texas vs. Wake Forest · [Yahoo Sports](https://sports.yahoo.com/college-football/articles/rose-bowl-braces-flood-watch-162847296.html) · tue 11:28am
-- Commanders&#39; defense made the Vikings abandon the run on final drive · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/commanders-defense-made-vikings-abandon-162526520.html) · tue 11:25am
-- Week 17 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 35-1 · [CBS Sports](https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-17-2026/) · tue 11:24am
-- Former Badgers star reaches major NFL milestone in third NFL season · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/former-badgers-star-reaches-major-162329487.html) · tue 11:23am
+- NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama · [CBS Sports](https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/) · wed 12:04pm
+- 2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 30 · [CBS Sports](https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-30/) · wed 12:03pm
+- Week 17 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 35-1 · [CBS Sports](https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-week-17-2026/) · wed 12:01pm
+- Biggest challenges of the 2027 WNBA schedule: 50-game expansion, more back-to-backs, tough road stretches & more · [Yahoo Sports](https://sports.yahoo.com/article/biggest-challenges-of-the-2027-wnba-schedule-50-game-expansion-more-back-to-backs-tough-road-stretches--more-170000893.html) · wed 12:00pm
+- Daronte Jones: Sonny Styles does great job preparing, he’s serious about his craft · [Yahoo Sports](https://sports.yahoo.com/nfl/articles/daronte-jones-sonny-styles-does-170000438.html) · wed 12:00pm
 
 ## Source status
 - All sources OK
